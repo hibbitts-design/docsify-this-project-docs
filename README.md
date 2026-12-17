@@ -40,8 +40,8 @@ Make It Yours
 ---
 
 - `_coverpage.md` – the logo, name, tagline, key features and the Get started and GitHub buttons (the first button is the main one)
-- `home.md` – the project's name, description, Get started button and About this project
-- `getting-started/` and `documentation/` – a folder for each group of pages, such as `your-first-site.md` and `publishing.md`
+- `home.md` – the project's name, description, a card for each part of the documentation and About this project
+- `getting-started/`, `guides/` and `reference/` – a folder for each group of pages, such as `your-first-site.md`, `troubleshooting.md` and `site-options.md`
 - `contributing.md` and `changelog.md` – pages of their own
 - `_sidebar.md` – the groups and pages, in reading order
 - `images/logo.png` – the logo on the cover

@@ -2,9 +2,12 @@
 - Getting Started
   - [Your First Site](getting-started/your-first-site.md)
   - [Choosing a Site Kind](getting-started/site-kinds.md)
-- Documentation
-  - [Publishing Your Site](documentation/publishing.md)
-  - [Updating a Published Site](documentation/updating.md)
-  - [FAQ](documentation/faq.md)
+- Guides
+  - [Publishing Your Site](guides/publishing.md)
+  - [Updating a Published Site](guides/updating.md)
+  - [Troubleshooting](guides/troubleshooting.md)
+- Reference
+  - [Site Options](reference/site-options.md)
+  - [FAQ](reference/faq.md)
 - [Contributing](contributing.md)
 - [Changelog](changelog.md)

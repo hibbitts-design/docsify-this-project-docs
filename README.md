@@ -40,12 +40,18 @@ Make It Yours
 ---
 
 - `_coverpage.md` – the logo, name, tagline, key features and the Get started and GitHub buttons (the first button is the main one)
-- `home.md` – the project's name, description, a card for each part of the documentation and About this project
+- `home.md` – the project's name, description, a card for each part of the documentation (its icon is named before its title, such as `fa-rocket` – any free [Font Awesome](https://fontawesome.com/search?ic=free) icon) and About this project
 - `getting-started/`, `guides/` and `reference/` – a folder for each group of pages, such as `your-first-site.md`, `troubleshooting.md` and `site-options.md`
 - `contributing.md` and `changelog.md` – pages of their own
 - `_sidebar.md` – the groups and pages, in reading order
 - `_navbar.md` – a link to the project's code at the top right
 - `images/logo.png` – the logo on the cover
+
+For a card icon in your theme colour, put an image in its place:
+
+```html
+<img src="https://api.iconify.design/fa6-solid/rocket.svg?color=%230374b5" alt="" data-no-zoom style="width:22px;height:22px;margin-right:4px;vertical-align:-3px">
+```
 
 To add a page:
 

@@ -1,17 +1,21 @@
 # Contributing
 
-Syllabus Kit welcomes contributions of every size – a typo fix, a sample syllabus or a new feature.
+Ideas, questions and fixes are all welcome.
 
 ## Report a problem
 
-Open an issue with what you ran, what you expected and what happened instead.
+[Open an issue](https://github.com/hibbitts-design/docsify-site-starter/issues) with what you chose, what you expected and what happened instead.
 
-## Suggest a change
+## Run it yourself
 
-1. **Fork** the repository and create a branch.
-2. **Make your change**, with a test if it changes how a command works.
-3. **Open a pull request** that says what it changes and why.
+Site Starter is a single web page. Serve its folder, as the live preview doesn't work from a `file://` page:
 
-## Code of conduct
+```bash
+python3 -m http.server 8790
+```
 
-Be kind and assume good intent – everyone here is learning.
+Then open http://localhost:8790/, and http://localhost:8790/tests/check.html to check that each line says "passed".
+
+## Before you change it
+
+`MAINTAINING.md` explains how it works and what it relies on in each Starter Kit.

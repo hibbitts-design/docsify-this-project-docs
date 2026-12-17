@@ -1,12 +1,12 @@
 ![logo](images/logo.png ':size=120')
 
-# Syllabus Kit :id=syllabus-kit-docs
+# Docsify Site Starter :id=docsify-site-starter-docs
 
-> Turn a Markdown syllabus into a web page and a printable PDF.
+> Set up a guide, textbook, course, workshop or project documentation website in your browser.
 
-- One Markdown file, two outputs
-- Readable on any screen, with screen readers too
-- Open source and free to adapt
+- Answer a few questions and watch a live preview
+- Publish to GitHub or Codeberg in one step
+- Plain Markdown pages that move with you
 
-[Get started](#syllabus-kit-docs)
-[GitHub](https://github.com/hibbitts-design/docsify-this-project-docs)
+[Get started](#docsify-site-starter-docs)
+[GitHub](https://github.com/hibbitts-design/docsify-site-starter)

@@ -1,10 +1,10 @@
 - [Overview](/)
 - Getting Started
-  - [Installation](getting-started/installation.md)
-  - [Quick Start](getting-started/quick-start.md)
+  - [Your First Site](getting-started/your-first-site.md)
+  - [Choosing a Site Kind](getting-started/site-kinds.md)
 - Documentation
-  - [Usage](documentation/usage.md)
-  - [Configuration](documentation/configuration.md)
+  - [Publishing Your Site](documentation/publishing.md)
+  - [Updating a Published Site](documentation/updating.md)
   - [FAQ](documentation/faq.md)
 - [Contributing](contributing.md)
 - [Changelog](changelog.md)

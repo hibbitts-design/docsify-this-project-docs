@@ -50,7 +50,7 @@ Make It Yours
 For a card icon in your theme colour, put an image in its place:
 
 ```html
-<img src="https://api.iconify.design/fa6-solid/rocket.svg?color=%230374b5" alt="" data-no-zoom style="width:22px;height:22px;margin-right:4px;vertical-align:-3px">
+<img src="https://api.iconify.design/fa6-solid/rocket.svg?color=%230374b5" alt="" data-no-zoom style="width:22px;height:22px">
 ```
 
 To add a page:

@@ -47,12 +47,6 @@ Make It Yours
 - `_navbar.md` – a link to the project's code at the top right
 - `images/logo.png` – the logo on the cover
 
-For a card icon in your theme colour, put an image in its place:
-
-```html
-<img src="https://api.iconify.design/fa6-solid/rocket.svg?color=%230374b5" alt="" data-no-zoom style="width:22px;height:22px">
-```
-
 To add a page:
 
 1. Add its Markdown file to a group's folder, or at the top for a page of its own

@@ -2,7 +2,7 @@
 
 Set up a guide, textbook, course, workshop or project documentation website in your browser.
 
-<div class="card-list card-titles-plain">
+<div class="card-list card-titles-plain card-icons-above">
 <div class="card">
 
 ## [:fas fa-rocket: Getting Started](/getting-started/your-first-site.md) <!-- {docsify-ignore} -->

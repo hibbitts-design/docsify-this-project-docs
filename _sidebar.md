@@ -11,3 +11,6 @@
   - [FAQ](reference/faq.md)
 - [Contributing](contributing.md)
 - [Changelog](changelog.md)
+- **Docsify-This Template Info**
+  - [GitHub Repository](https://github.com/hibbitts-design/docsify-this-project-docs)
+  - [ReadMe](https://github.com/hibbitts-design/docsify-this-project-docs/blob/main/README.md)
